@@ -1,0 +1,124 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef5f9;
+    text-align: center;
+    margin: 0;
+}
+
+h1 {
+    background-color: #176b87;
+    color: white;
+    padding: 25px;
+}
+
+h2 {
+    color: #176b87;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    width: 200px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #aaa;
+}
+
+.card p {
+    font-size: 30px;
+    color: green;
+}
+
+table {
+    margin: auto;
+    width: 70%;
+    background-color: white;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid gray;
+    padding: 15px;
+}
+
+th {
+    background-color: #176b87;
+    color: white;
+}
+td:nth-child(3) {
+    font-weight: bold;
+}
+
+td:last-child {
+    color: #176b87;
+}
+
+tr:hover {
+    background-color: #e1f2fa;
+}
+/* Available bed - Green */
+.available {
+    color: green;
+    background-color: lightgreen;
+    font-weight: bold;
+}
+
+/* Occupied bed - Red */
+.occupied {
+    color: red;
+    background-color: lightpink;
+    font-weight: bold;
+}.total {
+    border-top: 6px solid blue;
+}
+
+.available-card {
+    border-top: 6px solid green;
+}
+
+.occupied-card {
+    border-top: 6px solid red;
+}.hospital-info {
+    background-color: white;
+    margin: 25px auto;
+    padding: 15px;
+    width: 70%;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #aaa;
+}.contact {
+    background-color: white;
+    margin: 25px auto;
+    padding: 15px;
+    width: 70%;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #aaa;
+}footer {
+    background-color: #176b87;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}@media (max-width: 600px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    table {
+        width: 95%;
+    }
+
+    .hospital-info,
+    .contact {
+        width: 85%;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+}
