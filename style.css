@@ -122,3 +122,8 @@ tr:hover {
         font-size: 22px;
     }
 }
+.bed-icon {
+    font-size: 35px;
+    margin-right: 12px;
+    display: inline-block;
+}
