@@ -132,3 +132,10 @@ tr:hover {
     margin-right: 15px;
     display: inline-block;
 }
+td .bed-icon {
+    font-size: 60px !important;
+    display: inline-block;
+    line-height: 1.2;
+    vertical-align: middle;
+    margin-right: 15px;
+}
