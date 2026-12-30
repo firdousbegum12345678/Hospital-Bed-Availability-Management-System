@@ -122,20 +122,30 @@ tr:hover {
         font-size: 22px;
     }
 }
-.bed-icon {
-    font-size: 60px;
-    margin-right: 20px;
+
+    .bed-icon {
+    font-size: 70px !important;
     display: inline-block;
-}
-.bed-icon {
-    font-size: 55px;
-    margin-right: 15px;
-    display: inline-block;
-}
-td .bed-icon {
-    font-size: 60px !important;
-    display: inline-block;
-    line-height: 1.2;
     vertical-align: middle;
+    line-height: 1.2;
     margin-right: 15px;
+}
+}
+
+.bed-icon {
+    font-size: 70px !important;
+    display: inline-block;
+    vertical-align: middle;
+    line-height: 1.2;
+    margin-right: 15px;
+}
+}
+
+td .bed-icon {
+    font-size: 70px !important;
+    display: inline-block;
+    vertical-align: middle;
+    line-height: 1.2;
+    margin-right: 15px;
+}
 }
